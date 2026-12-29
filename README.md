@@ -6,7 +6,7 @@ A small reusable Codex skill for research workstations connected through SSH. It
 
 ## Install in Codex
 
-Ask Codex to install the `workstation-connect` folder in the repository as a user-level skill. Or copy the whole folder to `$CODEX_HOME/skills/workstation-connect` (typically `~/.codex/skills/workstation-connect` if CODEX_HOME is unset). Restart/refresh Codex if the skill is not immediately visible. It can be invoked as `$workstation-connect` or discovered normally.
+Ask Codex to install the `workstation-connect` folder in the repository as a user-level skill. Or copy the whole folder to `$HOME/.agents/skills/workstation-connect`, the current documented [user-level discovery location](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Older builds may also discover skills under `$CODEX_HOME/skills`; verify discovery in your installed version rather than installing duplicate copies. Restart/refresh Codex if the skill is not immediately visible. It can be invoked as `$workstation-connect` or discovered normally. To verify cross-project installation, open an unrelated project under the same local OS user, check that the skill is discoverable, and confirm the SSH alias resolves in that environment. Local Windows profiles and keys are not automatically shared with WSL or cloud runners; never copy a private key merely to make an unrelated environment connect.
 
 Then configure a private SSH alias in your local `~/.ssh/config` (see the skill reference). Try:
 
